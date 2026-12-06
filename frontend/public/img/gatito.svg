@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe3e8"/>
+      <stop offset="1" stop-color="#f7b9c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="url(#fondo)"/>
+  <!-- orejas -->
+  <polygon points="52,78 58,30 92,58" fill="#f2a65a"/>
+  <polygon points="148,78 142,30 108,58" fill="#f2a65a"/>
+  <polygon points="60,66 63,43 80,58" fill="#ffc9d1"/>
+  <polygon points="140,66 137,43 120,58" fill="#ffc9d1"/>
+  <!-- cabeza -->
+  <ellipse cx="100" cy="112" rx="62" ry="55" fill="#f2a65a"/>
+  <!-- rayas -->
+  <path d="M100 58 v18 M86 61 l3 15 M114 61 l-3 15" stroke="#d98a3d" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- hocico -->
+  <ellipse cx="100" cy="132" rx="26" ry="20" fill="#fff4e8"/>
+  <!-- ojos -->
+  <ellipse cx="76" cy="108" rx="9" ry="11" fill="#3a2a2a"/>
+  <ellipse cx="124" cy="108" rx="9" ry="11" fill="#3a2a2a"/>
+  <circle cx="79" cy="104" r="3.5" fill="#fff"/>
+  <circle cx="127" cy="104" r="3.5" fill="#fff"/>
+  <!-- nariz y boca -->
+  <polygon points="93,124 107,124 100,133" fill="#e46a85"/>
+  <path d="M100 133 v6 M100 139 q-8 8 -16 2 M100 139 q8 8 16 2" stroke="#3a2a2a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- bigotes -->
+  <g stroke="#7a5a5a" stroke-width="2" stroke-linecap="round">
+    <path d="M70 134 L36 128"/><path d="M70 140 L34 143"/>
+    <path d="M130 134 L164 128"/><path d="M130 140 L166 143"/>
+  </g>
+  <!-- mejillas -->
+  <circle cx="62" cy="130" r="8" fill="#ff9fb2" opacity=".55"/>
+  <circle cx="138" cy="130" r="8" fill="#ff9fb2" opacity=".55"/>
+</svg>
